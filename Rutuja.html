@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Rutuja Patil - Resume</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      font-family: 'Inter', sans-serif;
+      margin: 0;
+      background: #f0f2f5;
+      color: #333;
+    }
+    .resume-container {
+      display: flex;
+      flex-wrap: wrap;
+      max-width: 1100px;
+      margin: 40px auto;
+      background: #fff;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    .sidebar {
+      width: 100%;
+      max-width: 330px;
+      background-color: #102c44;
+      color: white;
+      padding: 30px 20px;
+    }
+    .sidebar img {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      object-fit: cover;
+      display: block;
+      margin: 0 auto 15px;
+      border: 2px solid #fff;
+      cursor: pointer;
+    }
+    .sidebar h2, .sidebar p {
+      text-align: center;
+      margin: 5px 0;
+    }
+    .section-title {
+      font-size: 14px;
+      margin-top: 25px;
+      font-weight: bold;
+      letter-spacing: 1px;
+      border-bottom: 1px solid #ffffff33;
+      padding-bottom: 5px;
+    }
+    .sidebar ul {
+      list-style: none;
+      padding-left: 0;
+      font-size: 14px;
+      line-height: 1.8;
+    }
+    .main {
+      flex: 1;
+      padding: 30px 40px;
+    }
+    .main h1 {
+      font-size: 32px;
+      margin-bottom: 5px;
+    }
+    .main h3 {
+      color: #00695c;
+      margin-top: 25px;
+    }
+    .main ul {
+      padding-left: 18px;
+      line-height: 1.6;
+      font-size: 15px;
+    }
+    .print-share {
+      text-align: center;
+      margin: 20px;
+    }
+    .print-share a, .print-share button {
+      margin: 5px;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 5px;
+      color: white;
+      cursor: pointer;
+      font-size: 14px;
+      text-decoration: none;
+      display: inline-block;
+      transition: background 0.3s;
+    }
+    .print-button { background: #00695c; }
+    .whatsapp { background: #25D366; }
+    .linkedin { background: #0a66c2; }
+
+    .print-share button:hover,
+    .print-share a:hover {
+      opacity: 0.85;
+    }
+
+    .skill-bar {
+      font-size: 14px;
+      margin-bottom: 20px;
+    }
+    .bar {
+      background-color: #ffffff33;
+      border-radius: 20px;
+      overflow: hidden;
+      margin: 4px 0 12px;
+      height: 10px;
+    }
+    .progress {
+      height: 100%;
+      border-radius: 20px;
+    }
+
+    @media (max-width: 768px) {
+      .resume-container {
+        flex-direction: column;
+      }
+      .sidebar, .main {
+        width: 100%;
+        max-width: 100%;
+      }
+      .main {
+        padding: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<!-- Share & Print Buttons -->
+<div class="print-share">
+  <button class="print-button" onclick="window.print()">🖨 Print</button>
+  <a class="whatsapp" href="https://api.whatsapp.com/send?phone=918459728401" target="_blank">📱 WhatsApp</a>
+  <a class="linkedin" href="https://www.linkedin.com/in/shravani-kale-6b0a04308?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank">🔗 LinkedIn</a>
+</div>
+
+<!-- Resume Layout -->
+<div class="resume-container">
+  <div class="sidebar">
+
+    <!-- ✅ Editable Profile Photo -->
+    <div style="text-align: center;">
+      <img id="profileImage" src="profile_photo.png" alt="Profile Photo" onclick="changeProfilePhoto()" />
+    </div>
+
+    <h2>Rutuja Patil</h2>
+    <p>Student</p>
+
+    <div class="section-title">Contact</div>
+    <ul>
+      <li>📞 9325903531</li>
+      <li>✉ rp967222@gmail.com</li>
+      <li>📍 Solapur, Maharashtra</li>
+    </ul>
+
+    <div class="section-title">Skills</div>
+    <ul>
+      <li>JAVA</li>
+      <li>HTML , CSS(Basics)</li>
+	  <li> C Language</li>
+      <li>Presentation</li>
+	  <li>Logical Thinking</li>
+    </ul>
+
+    <div class="section-title">Languages</div>
+    <div class="skill-bar">
+      <p>English</p>
+      <div class="bar"><div class="progress" style="width: 80%; background-color: #4caf50;"></div></div>
+      <p>Hindi</p>
+      <div class="bar"><div class="progress" style="width: 95%; background-color: #2196f3;"></div></div>
+      <p>Marathi</p>
+      <div class="bar"><div class="progress" style="width: 95%; background-color: #fbc02d;"></div></div>
+	   <p>Kannada</p>
+      <div class="bar"><div class="progress" style="width: 75%; background-color: #fbc02d;"></div></div>
+    </div>
+
+    <div class="section-title">Reference</div>
+    <ul>
+      <li>📞 9325903531</li>
+      <li>✉ rp967222@gmail.com</li>
+      <li>🔗 <a href="https://www.linkedin.com/public-profile/settings/?trk=d_flagship3_profile_self_view_public_profile&lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base%3B70FNOcqdQC%2Ba5vDg9KEwfQ%3D%3D" target="_blank" style="color: white;">LinkedIn Profile</a></li>
+    </ul>
+  </div>
+
+  <div class="main">
+    <h1>Rutuja <span style="color:#00695c;">Patil</span></h1>
+    <h3>Student, Shree Siddheshwar Women's College of Engineering, Solapur</h3>
+
+    <h3>Career Objective</h3>
+    <p>To work in a dynamic and challenging environment where I can effectively contribute my skills and grow professionally as an asset to the organization.</p>
+
+    <h3>Education</h3>
+    <ul>
+      <li><strong>B.Tech in Computer Science And Engineering</strong> (2024–2028)<br>Shree Siddheshwar Women's College of Engineering ,Solapur<br>CGPA (1st Year): 7.57 | Currently in 2nd Year, 4th Semester</li>
+      <li><strong>HSC(12th)</strong> (2024)<br>S.E.S. Chandak Junior College, Solapur<br>Percentage: 63%</li>
+      <li><strong>SSC (10th)</strong> (2022)<br>Shree Siddheshwar Girl's High School, Solapur<br>Percentage: 78.60%</li>
+    </ul>
+
+	
+    <h3>Certifications & Internships</h3>
+    <ul>
+      <li><a href="https://www.linkedin.com/posts/rutuja-patil-ba51a1358_offer-letter-ugcPost-7411802893735010304-x1Sw?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAFkEQ20BTdMKWgplY83EXEfnoqP8APezAxk" target="_blank">CodeAlpha Java Internship – JAVA</a></li>
+      
+<li>
+    <img src="a.jpg" width="300">
+
+</li>
+
+    </ul>
+
+    <h3>Projects</h3>
+    <ul>
+      <li>Club Member Selection </li>
+    </ul>
+  </div>
+</div>
+
+<script>
+  function changeProfilePhoto() {
+    const fileInput = document.createElement('input');
+    fileInput.type = 'file';
+    fileInput.accept = 'image/*';
+    fileInput.onchange = function(event) {
+      const image = document.getElementById('profileImage');
+      const file = event.target.files[0];
+      if (file) {
+        image.src = URL.createObjectURL(file);
+      }
+    };
+    fileInput.click();
+  }
+</script>
+
